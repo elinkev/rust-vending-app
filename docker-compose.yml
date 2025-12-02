@@ -1,0 +1,20 @@
+# docker-compose.yml
+version: "3"
+services:
+  backend:
+    build: ./backend
+    container_name: rust-vending-backend
+    volumes:
+      - ./backend:/app
+      # - ./vending-data.json:/app/vending-data.json
+    ports:
+      - "4000:4000"
+    command: ["node", "server.js"]
+
+  frontend:
+    build: ./frontend
+    container_name: rust-vending-frontend
+    ports:
+      - "5173:5173"
+    command: ["npm", "run", "dev"]
+

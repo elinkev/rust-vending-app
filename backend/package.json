@@ -1,0 +1,20 @@
+{
+  "name": "rust-vending-scanner",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  },
+  "dependencies": {
+    "@liamcottle/rustplus.js": "github:elinkev/rustplus.js",
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  }
+}

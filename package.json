@@ -1,0 +1,7 @@
+{
+  "scripts": {
+    "fcm-register": "node ./backend/node_modules/@liamcottle/rustplus.js/cli/index.js --config-file=./backend/rustplus.config.json fcm-register",
+    "fcm-listen": "node ./backend/node_modules/@liamcottle/rustplus.js/cli/index.js --config-file=./backend/rustplus.config.json fcm-listen",
+    "parse-server-details": "node ./backend/extract-server.js"
+  }
+}

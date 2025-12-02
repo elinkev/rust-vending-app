@@ -1,0 +1,12 @@
+# Node.js dependencies
+backend/node_modules/
+frontend/node_modules/
+
+# Rust+ scanner / temporary files
+backend/trigger-scan.txt
+backend/vending-data.json
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode
